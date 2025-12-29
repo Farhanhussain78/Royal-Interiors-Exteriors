@@ -1,0 +1,1872 @@
+<!DOCTYPE html>
+<html lang="en">
+    https://github.com/Farhanhussain78/Royal-Interiors-Exteriors.git
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Interior Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- MODERN LUXURY CSS --- */
+        :root {
+            --primary-gold: #D4AF37; /* Metallic Gold */
+            --bg-dark: #0f0f0f;
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --text-white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* --- HEADER --- */
+        header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 30px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 10;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            color: var(--text-white);
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo span {
+            color: var(--primary-gold);
+            font-style: italic;
+        }
+
+        .menu-btn {
+            color: var(--text-white);
+            cursor: pointer;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 1px solid transparent;
+            transition: 0.3s;
+        }
+
+        .menu-btn:hover {
+            color: var(--primary-gold);
+            border-bottom: 1px solid var(--primary-gold);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            width: 100%;
+            /* Moody Interior Image */
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1974&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .hero-content {
+            text-align: center;
+            color: var(--text-white);
+            max-width: 800px;
+            padding: 0 20px;
+            animation: slideUp 1s ease-out;
+        }
+
+        /* Elegant Title Typography */
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 5rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin-bottom: 40px;
+            color: #ddd;
+            letter-spacing: 0.5px;
+        }
+
+        /* Modern Button */
+        .cta-btn {
+            background: transparent;
+            color: var(--text-white);
+            padding: 18px 45px;
+            border: 1px solid var(--primary-gold);
+            font-size: 1rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: var(--primary-gold);
+            z-index: -1;
+            transition: 0.4s ease;
+        }
+
+        .cta-btn:hover::before {
+            width: 100%;
+        }
+
+        .cta-btn:hover {
+            color: #000; /* Text turns black on gold */
+            border-color: var(--primary-gold);
+        }
+        
+
+        /* --- GLASS MORPHISM STATS BAR --- */
+        .glass-stats {
+            position: absolute;
+            bottom: 60px;
+            width: 90%;
+            max-width: 1100px;
+            /* The Glass Effect */
+            background: rgba(20, 20, 20, 0.6); 
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            
+            padding: 30px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 2px; /* Slight rounding but mostly sharp */
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .stat-box {
+            text-align: left;
+        }
+
+        .stat-box h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-gold);
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+        }
+
+        .stat-box p {
+            color: #ccc;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        /* Vertical lines between stats */
+        .stat-divider {
+            width: 1px;
+            height: 50px;
+            background: rgba(255,255,255,0.2);
+        }
+
+        /* --- OVERLAY MENU --- */
+        .nav-overlay {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            z-index: 100;
+            top: 0;
+            right: 0;
+            background-color: #111;
+            overflow-x: hidden;
+            transition: 0.5s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .nav-overlay a {
+            padding: 15px;
+            text-decoration: none;
+            font-size: 3rem;
+            font-family: 'Playfair Display', serif;
+            color: #555;
+            display: block;
+            transition: 0.3s;
+        }
+
+        .nav-overlay a:hover {
+            color: var(--primary-gold);
+            transform: scale(1.1);
+        }
+
+        .nav-overlay .closebtn {
+            position: absolute;
+            top: 20px;
+            right: 45px;
+            font-size: 50px;
+            font-family: sans-serif;
+        }
+
+        /* --- MODAL --- */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 200;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-content {
+            background-color: #1a1a1a;
+            margin: 10% auto;
+            padding: 40px;
+            border: 1px solid var(--primary-gold);
+            width: 90%;
+            max-width: 500px;
+            color: white;
+            position: relative;
+        }
+
+        .close-modal {
+            color: #fff;
+            float: right;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        .modal input, .modal textarea {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background: #2a2a2a;
+            border: none;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .modal input:focus, .modal textarea:focus {
+            outline: 1px solid var(--primary-gold);
+        }
+
+        /* --- ANIMATIONS --- */
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* --- MOBILE RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 3rem; }
+            .glass-stats {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+                padding: 20px;
+                bottom: 20px;
+                width: 95%;
+            }
+            .stat-box { text-align: center; }
+            .stat-divider { display: none; }
+            header { padding: 20px; }
+        }
+        /* --- ABOUT SECTION STYLES --- */
+        .about-section {
+            padding: 100px 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #141414; /* Slightly lighter than main bg */
+            position: relative;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Split into 2 columns */
+            gap: 60px;
+            align-items: center;
+        }
+
+        /* Left Side: The Image */
+        .about-image-wrapper {
+            position: relative;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 5px;
+            filter: brightness(0.8);
+            box-shadow: 20px 20px 0px var(--primary-gold); /* Gold Offset Border */
+            transition: 0.5s;
+        }
+
+        .about-image:hover {
+            transform: translateY(-10px);
+            box-shadow: 20px 30px 20px rgba(0,0,0,0.5);
+        }
+
+        /* Right Side: The Text */
+        .about-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--text-white);
+            margin-bottom: 20px;
+        }
+
+        .about-content h2 span {
+            color: var(--primary-gold);
+        }
+
+        .about-content p {
+            color: #aaa;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            font-size: 1rem;
+        }
+
+        /* Modern Grid for the Features (Instead of the Circle) */
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .feature-icon {
+            font-size: 1.5rem;
+            color: var(--primary-gold);
+            background: rgba(212, 175, 55, 0.1);
+            padding: 10px;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .feature-text {
+            color: white;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        /* Gold Link Button */
+        .more-btn {
+            color: var(--primary-gold);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            border-bottom: 2px solid var(--primary-gold);
+            padding-bottom: 5px;
+            transition: 0.3s;
+        }
+
+        .more-btn:hover {
+            color: white;
+            border-bottom: 2px solid white;
+        }
+
+        /* Responsive Fix */
+        @media (max-width: 900px) {
+            .container { grid-template-columns: 1fr; }
+            .about-image { height: 300px; margin-bottom: 30px; box-shadow: 10px 10px 0px var(--primary-gold); }
+            .about-section { padding: 50px 20px; }
+            .about-content h2 { font-size: 2rem; }
+        }
+        /* --- WHY ROYALS SECTION (Card Grid) --- */
+        .why-us-section {
+            padding: 80px 50px;
+            text-align: center;
+            background-color: #0f0f0f; /* Deep dark background */
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 50px;
+        }
+
+        .section-title span {
+            color: var(--primary-gold);
+            font-style: italic;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .benefit-card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            padding: 40px 20px;
+            border-radius: 10px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-gold);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.15); /* Gold Glow */
+        }
+
+        .benefit-icon {
+            font-size: 2.5rem;
+            color: var(--primary-gold);
+            margin-bottom: 10px;
+        }
+
+        .benefit-title {
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        /* --- UPDATED ABOUT SECTION TEXT --- */
+        .about-text-block {
+            color: #ccc;
+            line-height: 1.8;
+            font-size: 1rem;
+            margin-bottom: 30px;
+        }
+        
+        .gold-btn {
+            display: inline-block;
+            background-color: var(--primary-gold);
+            color: #000;
+            padding: 15px 35px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px; /* Pill shape like image */
+            transition: 0.3s;
+        }
+
+        .gold-btn:hover {
+            background-color: white;
+            color: var(--primary-gold);
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            .benefits-grid { grid-template-columns: 1fr 1fr; } 
+            .section-title { font-size: 2rem; }
+        }
+        /* --- PROJECTS SECTION (Masonry Grid) --- */
+        .projects-section {
+            padding: 100px 50px;
+            background-color: #0f0f0f; /* Deep Dark Background */
+            text-align: center;
+        }
+
+        .projects-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .projects-subtitle {
+            color: var(--primary-gold);
+            font-family: 'Poppins', sans-serif;
+            letter-spacing: 2px;
+            font-weight: 500;
+            margin-bottom: 60px;
+            text-transform: uppercase;
+        }
+
+        /* Masonry Layout using CSS Columns */
+        .projects-masonry {
+            column-count: 3;
+            column-gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .project-item {
+            position: relative;
+            margin-bottom: 25px;
+            break-inside: avoid; /* Prevents item from splitting across columns */
+            border-radius: 2px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: all 0.4s ease;
+        }
+
+        .project-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+            filter: brightness(0.9); /* Slightly dim for mood */
+        }
+
+        /* Gold Overlay on Hover */
+        .project-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* Gold Gradient Overlay */
+            background: linear-gradient(to top, rgba(212, 175, 55, 0.9), rgba(212, 175, 55, 0.4));
+            display: flex;
+            flex-direction: column;
+            justify-content: end;
+            padding: 30px;
+            opacity: 0;
+            transition: all 0.4s ease;
+        }
+
+        .project-item:hover .project-overlay {
+            opacity: 1;
+        }
+
+        .project-item:hover img {
+            transform: scale(1.05);
+            filter: brightness(1);
+        }
+
+        .project-overlay h3 {
+            color: white;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+            transform: translateY(20px);
+            transition: 0.4s ease;
+        }
+
+        .project-overlay p {
+            color: #222;
+            font-weight: 600;
+            transform: translateY(20px);
+            transition: 0.4s ease 0.1s; /* Slight delay */
+        }
+
+        .project-item:hover h3, 
+        .project-item:hover p {
+            transform: translateY(0);
+        }
+
+        /* Responsive - Make 2 columns on tablet, 1 on mobile */
+        @media (max-width: 900px) {
+            .projects-masonry { column-count: 2; }
+            .projects-title { font-size: 2.5rem; }
+        }
+        @media (max-width: 600px) {
+            .projects-masonry { column-count: 1; }
+        }
+        /* --- PROJECTS SECTION (Masonry Grid) --- */
+        .projects-section {
+            padding: 100px 50px;
+            background-color: #0f0f0f; /* Deep Dark Background */
+            text-align: center;
+        }
+
+        .projects-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .projects-subtitle {
+            color: var(--primary-gold);
+            font-family: 'Poppins', sans-serif;
+            letter-spacing: 2px;
+            font-weight: 500;
+            margin-bottom: 60px;
+            text-transform: uppercase;
+        }
+
+        /* Masonry Layout using CSS Columns */
+        .projects-masonry {
+            column-count: 3;
+            column-gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .project-item {
+            position: relative;
+            margin-bottom: 25px;
+            break-inside: avoid; /* Prevents item from splitting across columns */
+            border-radius: 2px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: all 0.4s ease;
+        }
+
+        .project-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+            filter: brightness(0.9); /* Slightly dim for mood */
+        }
+
+        /* Gold Overlay on Hover */
+        .project-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* Gold Gradient Overlay */
+            background: linear-gradient(to top, rgba(212, 175, 55, 0.9), rgba(212, 175, 55, 0.4));
+            display: flex;
+            flex-direction: column;
+            justify-content: end;
+            padding: 30px;
+            opacity: 0;
+            transition: all 0.4s ease;
+        }
+
+        .project-item:hover .project-overlay {
+            opacity: 1;
+        }
+
+        .project-item:hover img {
+            transform: scale(1.05);
+            filter: brightness(1);
+        }
+
+        .project-overlay h3 {
+            color: white;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+            transform: translateY(20px);
+            transition: 0.4s ease;
+        }
+
+        .project-overlay p {
+            color: #222;
+            font-weight: 600;
+            transform: translateY(20px);
+            transition: 0.4s ease 0.1s; /* Slight delay */
+        }
+
+        .project-item:hover h3, 
+        .project-item:hover p {
+            transform: translateY(0);
+        }
+
+        /* Responsive - Make 2 columns on tablet, 1 on mobile */
+        @media (max-width: 900px) {
+            .projects-masonry { column-count: 2; }
+            .projects-title { font-size: 2.5rem; }
+        }
+        @media (max-width: 600px) {
+            .projects-masonry { column-count: 1; }
+        }
+        /* --- SERVICES / PROCESS SECTION --- */
+        .services-section {
+            padding: 80px 40px;
+            background-color: #111; /* Dark Background */
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Dark Card Style from your 4th Image */
+        .service-card {
+            background-color: #2b2b2b; /* Matches the dark grey in image */
+            padding: 40px 30px;
+            text-align: center;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+            height: 100%; /* Equal height */
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-bottom: 3px solid var(--primary-gold);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary-gold);
+            margin-bottom: 20px;
+        }
+
+        .service-title {
+            color: white;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .service-desc {
+            color: #aaa;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            font-family: 'Poppins', sans-serif;
+        }
+        /* --- LET'S CONNECT SECTION (Redesigned) --- */
+        .connect-section {
+            position: relative;
+            padding: 80px 50px;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2000&auto=format&fit=crop'); /* Blueprint/Sketch Background */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallax effect */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .connect-container {
+            max-width: 1200px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        /* Left Side: Text */
+        .connect-text h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: white;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .connect-subtitle {
+            color: var(--primary-gold);
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            display: block;
+        }
+
+        .connect-text p {
+            color: #ccc;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            font-size: 1rem;
+        }
+
+        /* Right Side: The White Form Card */
+        .consult-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            max-width: 450px;
+            margin-left: auto; /* Pushes card to the right */
+        }
+
+        .consult-card h3 {
+            color: #222;
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #333;
+            font-size: 0.9rem;
+        }
+        
+        .form-group span.required {
+            color: var(--primary-gold);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+        }
+
+        .submit-btn {
+            background-color: var(--primary-gold);
+            color: white;
+            font-weight: 600;
+            border: none;
+            width: 100%;
+            padding: 15px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            background-color: #b59020;
+            transform: translateY(-2px);
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .connect-container { grid-template-columns: 1fr; text-align: center; }
+            .consult-card { margin: 0 auto; }
+            .connect-text h2 { font-size: 3rem; }
+        }
+        /* --- NOTHING MORE (M-O-R-E) SECTION --- */
+        .more-section {
+            padding: 100px 50px;
+            background-color: #050505; /* Very dark background */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .more-container {
+            max-width: 1200px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 30% 70%; /* Split: Text on left, Steps on right */
+            gap: 50px;
+            align-items: center;
+        }
+
+        /* Left Side Text */
+        .more-text h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: white;
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+
+        .more-text h2 span {
+            color: var(--primary-gold); /* 'MORE' in gold */
+        }
+
+        .more-subtitle {
+            color: var(--primary-gold);
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            display: block;
+            font-weight: 600;
+        }
+
+        .learn-more-link {
+            display: inline-block;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+            text-decoration: none;
+            border-bottom: 2px solid var(--primary-gold);
+            padding-bottom: 5px;
+            transition: 0.3s;
+        }
+
+        .learn-more-link:hover {
+            color: var(--primary-gold);
+        }
+
+        /* Right Side Steps (M-O-R-E) */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+
+        .step-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+
+        /* The Big Background Letter */
+        .step-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 6rem;
+            font-weight: 900;
+            color: #222; /* Subtle dark grey background letter */
+            line-height: 1;
+            position: relative;
+            z-index: 1;
+            transition: 0.3s;
+        }
+        
+        .step-item:hover .step-letter {
+            color: rgba(212, 175, 55, 0.2); /* Glows gold on hover */
+        }
+
+        /* The Icon Overlay */
+        .step-icon-overlay {
+            position: absolute;
+            top: 25px;
+            z-index: 2;
+            font-size: 2rem;
+            color: var(--primary-gold);
+            background: #050505; /* Matches bg to cut through letter */
+            padding: 5px; 
+            border-radius: 50%;
+        }
+
+        .step-title {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .step-desc {
+            color: #888;
+            font-size: 0.85rem;
+            line-height: 1.4;
+            max-width: 150px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 900px) {
+            .more-container { grid-template-columns: 1fr; text-align: center; }
+            .steps-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+            .step-item { margin-bottom: 20px; }
+        }
+        /* --- PROMO BANNER SECTION --- */
+        .promo-banner {
+            background-color: #1a1a1a; /* Dark Grey Background */
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            padding: 40px 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .banner-container {
+            max-width: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        /* The "1 DAY" Logo Design in CSS */
+        .one-day-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Montserrat', sans-serif; /* Blocky font */
+        }
+
+        .big-one {
+            font-size: 5rem;
+            color: white;
+            font-weight: 800;
+            line-height: 1;
+            text-shadow: 2px 2px 0px var(--primary-gold);
+        }
+
+        .logo-text-stack {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            line-height: 1.1;
+        }
+
+        .top-text {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .middle-box {
+            background-color: var(--primary-gold);
+            color: black;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 2px 5px;
+            text-transform: uppercase;
+        }
+
+        .bottom-text {
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Center Text */
+        .banner-message {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2rem;
+            color: white;
+            font-weight: 500;
+            text-align: center;
+            flex-grow: 1; /* Takes up available space */
+        }
+
+        /* Button Style Override for Banner */
+        .banner-btn {
+            background: transparent;
+            border: 2px solid var(--primary-gold);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+            white-space: nowrap;
+        }
+
+        .banner-btn:hover {
+            background: var(--primary-gold);
+            color: black;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 900px) {
+            .banner-container { flex-direction: column; text-align: center; }
+            .one-day-logo { margin-bottom: 10px; }
+            .banner-message { font-size: 1.5rem; margin-bottom: 20px; }
+        }
+        /* --- AFFORDABLE PARTNER & STATS SECTION --- */
+        .affordable-section {
+            padding: 100px 50px;
+            background-color: #0f0f0f; /* Matches Dark Theme */
+            text-align: center;
+            border-bottom: 1px solid #222;
+        }
+
+        .affordable-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .affordable-text {
+            color: #bbb;
+            font-size: 1rem;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto 60px auto; /* Centers the text */
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* 4-Column Stats Grid */
+        .stats-grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+            align-items: center;
+        }
+
+        .stat-block {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .stat-big {
+            font-size: 4.5rem;
+            font-weight: 700;
+            color: var(--primary-gold); /* Gold Numbers */
+            line-height: 1;
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .stat-label {
+            color: white;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .stats-grid-4 {
+                grid-template-columns: 1fr 1fr; /* 2 columns on tablet */
+                gap: 50px;
+            }
+            .affordable-title { font-size: 2rem; }
+        }
+        @media (max-width: 480px) {
+            .stats-grid-4 {
+                grid-template-columns: 1fr; /* 1 column on mobile */
+            }
+        }
+        /* --- ADDITIONAL SERVICES SECTION (Page 10) --- */
+        .extra-services-section {
+            padding: 100px 50px;
+            background-color: #141414; /* Slightly lighter dark */
+            text-align: center;
+        }
+
+        .extra-services-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .extra-services-subtitle {
+            color: var(--primary-gold);
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 60px;
+            display: block;
+            font-size: 1rem;
+        }
+
+        .service-type-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-type-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .service-img-wrapper {
+            width: 100%;
+            height: 350px;
+            border-radius: 30px; /* Heavy rounding like the image */
+            overflow: hidden;
+            margin-bottom: 25px;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 2px solid transparent;
+            transition: 0.3s;
+        }
+
+        .service-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        /* Hover Effects */
+        .service-type-card:hover .service-img-wrapper {
+            border-color: var(--primary-gold);
+            transform: translateY(-10px);
+        }
+
+        .service-type-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .service-type-name {
+            font-family: 'Poppins', sans-serif;
+            color: white;
+            font-size: 1.4rem;
+            font-weight: 500;
+            max-width: 200px;
+            line-height: 1.3;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .service-type-grid { grid-template-columns: 1fr; }
+            .service-img-wrapper { height: 300px; }
+        }
+        /* --- FOOTER SECTION (Contact Only) --- */
+        .site-footer {
+            background-color: #050505; /* Deepest Black */
+            padding: 80px 20px 30px 20px;
+            color: #bbbbbb;
+            font-size: 1rem;
+            border-top: 1px solid #222;
+            text-align: center; /* Center text */
+        }
+
+        .footer-content {
+            max-width: 600px; /* Limit width for readability */
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .site-footer h3 {
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+            margin-top: 20px;
+        }
+
+        /* Social Icons */
+        .social-icons {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 40px;
+            justify-content: center;
+        }
+
+        .social-icons a {
+            color: var(--primary-gold);
+            font-size: 1.5rem;
+            transition: 0.3s;
+            border: 1px solid var(--primary-gold);
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        .social-icons a:hover {
+            background-color: var(--primary-gold);
+            color: black;
+            transform: translateY(-5px);
+        }
+
+        /* Contact Details */
+        .contact-row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+            align-items: flex-start;
+            text-align: left; /* Keep address text left aligned for readability */
+            width: 100%;
+            justify-content: center; /* Center the block */
+        }
+
+        .contact-row i {
+            color: var(--primary-gold);
+            font-size: 1.2rem;
+            margin-top: 4px; 
+            min-width: 25px; /* Ensures alignment */
+        }
+
+        .contact-text {
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        /* Copyright Bar */
+        .footer-bottom {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #1a1a1a;
+            font-size: 0.85rem;
+            color: #666;
+            width: 100%;
+        }
+    </style>
+    
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-layer-group" style="color:var(--primary-gold)"></i>
+            ROYAL <span>INTERIORS & EXTERIORS</span>
+        </div>
+        <div class="menu-btn" onclick="openNav()">
+            Menu <i class="fa-solid fa-bars-staggered" style="margin-left: 8px;"></i>
+        </div>
+    </header>
+
+    <div id="myNav" class="nav-overlay">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <a href="#" onclick="closeNav()">Home</a>
+        <a href="#" onclick="closeNav()">Glass works</a>
+        <a href="#" onclick="closeNav()">Services</a>
+        <a href="#" onclick="closeNav()">Furniture</a>      
+        <a href="#" onclick="closeNav()">Contact</a>
+    </div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p>EST. 2010 NAGARKURNOOL</p>
+            <h1>Design That <br> Inspires Life.</h1>
+            <button class="cta-btn" onclick="openModal()">Start Your Project</button>
+        </div>
+
+        <div class="glass-stats">
+            <div class="stat-box">
+                <h3>15+</h3>
+                <p>Years Experience</p>
+            </div>
+            
+            <div class="stat-divider"></div>
+
+            <div class="stat-box">
+                <h3>200+</h3>
+                <p>Projects Done</p>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="stat-box">
+                <h3>100%</h3>
+                <p>Client Satisfaction</p>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="stat-box">
+                <h3><i class="fa-solid fa-award"></i></h3>
+                <p>Award Winning</p>
+            </div>
+        </div>
+    </section>
+<section class="about-section">
+        <div class="container">
+            
+            <div class="about-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?q=80&w=2076&auto=format&fit=crop" alt="Interior Plan" class="about-image">
+            </div>
+
+            <div class="about-content">
+                <h2>Best Interior Designers <br> in <span>Nagarkurnool</span></h2>
+                
+                <p>
+                    Royal Interiors and EXTERIORS is the most renowned and leading interior designing company in Hyderabad, Telangana. Established in 2025 by a group of elite architects and decorators, we deal with all kinds of luxury home decor and commercial designing.
+                </p>
+                
+                <p>
+                    Our turnkey project execution offers a complete package, helping you get the best designs within committed timelines.
+                </p>
+
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-gem"></i></div>
+                        <div class="feature-text">Premium Quality</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div class="feature-text">On-Time Delivery</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="feature-text">5 Years Warranty</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-wallet"></i></div>
+                        <div class="feature-text">Material Transparency</div>
+                    </div>
+                </div>
+
+                <a href="#" class="more-btn">More about Future Interiors <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+        </div>
+    </section>
+   
+
+    <section class="why-us-section">
+        <h2 class="section-title">Why <span>Royal?</span></h2>
+
+        <div class="benefits-grid">
+            
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                <div class="benefit-title">Interior Fit Out</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-shield-cat"></i></div>
+                <div class="benefit-title">Site Supervision</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                <div class="benefit-title">Quality of Finish</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-palette"></i></div>
+                <div class="benefit-title">Design Supervision</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-star"></i></div>
+                <div class="benefit-title">Reliability</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                <div class="benefit-title">Control of Cost</div>
+            </div>
+
+        </div>
+    </section>
+    <section class="projects-section">
+        <h2 class="projects-title">Our Projects</h2>
+        <p class="projects-subtitle">Some of Our Recent Works</p>
+
+        <div class="projects-masonry">
+            
+            <div class="project-item">
+                <img src="image.png" alt="Puja Room">
+                <div class="project-overlay">
+                    <h3>Doors</h3>
+                    <p>Custom Door Desgin</p>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <img src="image copy.png" alt="Living room">
+                <div class="project-overlay">
+                    <h3>The Royal hall</h3>
+                    <p>Living Room</p>
+                </div>
+            </div>
+
+             <div class="project-item">
+                <img src="image copy 2.png" alt="Kitchen">
+                <div class="project-overlay">
+                    <h3>Glass doors</h3>
+                    <p>Office Rooms</p>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <img src="image copy 3.png" alt="Living Room">
+                <div class="project-overlay">
+                    <h3>Royal Furnitures</h3>
+                    <p>Sofas,Tables,Chairs etc</p>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <img src="https://images.unsplash.com/photo-1595514535215-8a45302fcf38?q=80&w=2070&auto=format&fit=crop" alt="Wardrobe">
+                <div class="project-overlay">
+                    <h3>Sleek Storage</h3>
+                    <p>Bedroom Wardrobe</p>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop" alt="Dining">
+                <div class="project-overlay">
+                    <h3>Elegant Dining</h3>
+                    <p>Dining Space</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="services-section">
+        <h2 class="section-title">Our <span>Specialization</span></h2>
+        <p style="color:#888; margin-bottom: 50px;">Premium Manufacturing & Installation Services</p>
+
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-couch"></i></div>
+                <h3 class="service-title">Custom Furniture</h3>
+                <p class="service-desc">
+                    We manufacture bespoke furniture tailored to your space. From luxury sofas to ergonomic office chairs, our carpentry ensures durability and style.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-regular fa-window-maximize"></i></div>
+                <h3 class="service-title">Glass Doors & Partitions</h3>
+                <p class="service-desc">
+                    Specialists in toughened glass partitions, sliding glass doors, and shower cubicles. We use premium fittings to ensure safety and elegance.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-border-all"></i></div>
+                <h3 class="service-title">UPVC & Aluminium Windows</h3>
+                <p class="service-desc">
+                    High-performance window solutions that offer soundproofing and weather resistance. Available in various finishes to match your exterior.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+                <h3 class="service-title">Direct Manufacturer Pricing</h3>
+                <p class="service-desc">
+                    Since we manufacture our own furniture and source glass directly, we cut out the middleman to give you the best market rates.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                <h3 class="service-title">Fast Installation</h3>
+                <p class="service-desc">
+                    We understand the value of time. Our expert installation team ensures your glass and furniture are set up within 45 days.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                <h3 class="service-title">Modern Designs</h3>
+                <p class="service-desc">
+                    We stay updated with the latest trends in glass fittings and furniture ergonomics to give your space a contemporary look.
+                </p>
+            </div>
+
+        </div>
+    </section>
+    <section id="contact-section" class="connect-section">
+        <div class="connect-container">
+            
+            <div class="connect-text">
+                <h2>Let's Connect</h2>
+                <span class="connect-subtitle">Get Free Consultation Request</span>
+                
+                <p>
+                    Our interior designers and architects use next-gen Design, Technology, skilled workforce & Implementation methods to solve not just today’s needs, but even the ones you don’t foresee for tomorrow.
+                </p>
+                <p>
+                    With our specialized capabilities in glass, furniture, and windows, we have been ranked the Best in Hyderabad since the last 5 years. Start your journey with us today by filling out the form, and let’s create something beautiful together!
+                </p>
+            </div>
+
+            <div class="consult-card">
+                <h3>Get A Free Consultation</h3>
+                
+                <form onsubmit="event.preventDefault(); alert('Consultation Requested! We will call you shortly.');">
+                    
+                    <div class="form-group">
+                        <label>Name <span class="required">*</span></label>
+                        <input type="text" class="form-control" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Mobile <span class="required">*</span></label>
+                        <input type="tel" class="form-control" placeholder="Enter your mobile number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>About your requirement <span class="required">*</span></label>
+                        <select class="form-control">
+                            <option>New Furniture</option>
+                            <option>Glass Partitions/Doors</option>
+                            <option>UPVC Windows</option>
+                            <option>Full Home Interior</option>
+                            <option>Office Setup</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Book a Free Consultation</button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <section class="more-section">
+        <div class="more-container">
+            
+            <div class="more-text">
+                <h2>Nothing <br><span>MORE!</span></h2>
+                <span class="more-subtitle">How Does It Work?</span>
+                <a href="#contact-section" class="learn-more-link">Start Journey</a>
+            </div>
+
+            <div class="steps-grid">
+                
+                <div class="step-item">
+                    <div class="step-letter">M</div>
+                    <div class="step-icon-overlay"><i class="fa-solid fa-mug-hot"></i></div>
+                    <div class="step-title">Meet</div>
+                    <p class="step-desc">our designer over a cup of coffee</p>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-letter">O</div>
+                    <div class="step-icon-overlay"><i class="fa-regular fa-hand-pointer"></i></div>
+                    <div class="step-title">Opt</div>
+                    <p class="step-desc">your personalized design together</p>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-letter">R</div>
+                    <div class="step-icon-overlay"><i class="fa-solid fa-couch"></i></div>
+                    <div class="step-title">Relax</div>
+                    <p class="step-desc">while it's getting ready & installed</p>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-letter">E</div>
+                    <div class="step-icon-overlay"><i class="fa-solid fa-house-chimney-user"></i></div>
+                    <div class="step-title">Enjoy</div>
+                    <p class="step-desc">moving to your new home!</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section class="promo-banner">
+        <div class="banner-container">
+            
+            <div class="one-day-logo">
+                <div class="big-one">1</div>
+                <div class="logo-text-stack">
+                    <div class="top-text">DAY</div>
+                    <div class="middle-box">INTERIOR DESIGN</div>
+                    <div class="bottom-text">ESTIMATION</div>
+                </div>
+            </div>
+
+            <h2 class="banner-message">Get Estimated design in a <br> <strong>single day!</strong></h2>
+
+            <a href="#contact-section" class="banner-btn">
+                CONNECT NOW <i class="fa-solid fa-chevron-right" style="font-size: 0.8em; margin-left:5px;"></i>
+            </a>
+
+        </div>
+    </section>
+    <section class="affordable-section">
+        <h2 class="affordable-title">An affordable interior partner</h2>
+        
+        <p class="affordable-text">
+            Royals Interiors help create Classy and Contemporary Home interior designs and exteriors designs, 
+            Office interior designs and Commercial interior designs in All over India with a one stop solution for 
+            all your smart luxury interiors. Our interior designers always focus on offering innovative and 
+            state of the art interior design ideas at pocket friendly budgets which makes us Hyderabad's 
+            best interior designers.
+        </p>
+
+        <div class="stats-grid-4">
+            
+            <div class="stat-block">
+                <div class="stat-big">250</div>
+                <div class="stat-label">Projects Finished</div>
+            </div>
+
+            <div class="stat-block">
+                <div class="stat-big">40<sup style="font-size: 0.5em">+</sup></div>
+                <div class="stat-label">Our Team</div>
+            </div>
+
+            <div class="stat-block">
+                <div class="stat-big">218</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+
+      
+
+
+        </div>
+    </section>
+    <section class="extra-services-section">
+        <h2 class="extra-services-title">Our Interior Services</h2>
+        <span class="extra-services-subtitle">STILL WE CAN HELP YOU!</span>
+
+        <div class="service-type-grid">
+            
+            <div class="service-type-card">
+                <div class="service-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop" alt="Commercial Design">
+                </div>
+                <h3 class="service-type-name">Commercial Interior design</h3>
+            </div>
+
+            <div class="service-type-card">
+                <div class="service-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" alt="Residential Design">
+                </div>
+                <h3 class="service-type-name">Residential Interior design</h3>
+            </div>
+
+            <div class="service-type-card">
+                <div class="service-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=1932&auto=format&fit=crop" alt="Hospitality Design">
+                </div>
+                <h3 class="service-type-name">Hospitality Interior design</h3>
+            </div>
+
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-content">
+            
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+
+            <h3>Get In Touch</h3>
+            
+            <div class="contact-row">
+                <i class="fa-solid fa-phone"></i>
+                <div class="contact-text">
+                    +91 9700355312 / +91 9296959166
+                </div>
+            </div>
+
+            <div class="contact-row">
+                <i class="fa-solid fa-envelope-open-text"></i>
+                <div class="contact-text">
+                    Info@royalsinteriors.in
+                </div>
+            </div>
+
+            <div class="contact-row">
+                <i class="fa-solid fa-location-dot"></i>
+                <div class="contact-text">
+                    2nd Floor, CWS One, Kondapur,<br>
+                    Hyderabad - 500084.
+                </div>
+            </div>
+
+            <div class="contact-row">
+                <i class="fa-solid fa-location-dot"></i>
+                <div class="contact-text">
+                    H. NO: 2-4-807, Near Sai Baba Temple,<br>
+                    New Nagole Colony, Nagole, Kothapet,<br>
+                    Hyderabad - 500035.
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            &copy; 2025 Royals Interiors. All Rights Reserved. Desgined and developed By Farhan Hussain
+        </div>
+    </footer>
+    <div id="consultModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h2 style="font-family:'Playfair Display'; margin-bottom: 20px;">Let's Talk Design</h2>
+            
+            <form onsubmit="event.preventDefault(); alert('We have received your request!'); closeModal();">
+                <input type="text" placeholder="Name" required>
+                <input type="tel" placeholder="Phone" required>
+                <textarea rows="4" placeholder="Tell us about your space..."></textarea>
+                <button type="submit" class="cta-btn" style="width: 100%; margin-top: 10px; background:var(--primary-gold); color:black;">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Javascript Logic
+        function openNav() {
+            document.getElementById("myNav").style.width = "100%";
+        }
+        function closeNav() {
+            document.getElementById("myNav").style.width = "0%";
+        }
+        
+        var modal = document.getElementById("consultModal");
+        function openModal() {
+            modal.style.display = "block";
+        }
+        function closeModal() {
+            modal.style.display = "none";
+        }
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
